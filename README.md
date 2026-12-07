@@ -1,3 +1,20 @@
+## About this repo
+
+Jaswanth's copy of [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill), kept for testing business ideas. It's a set of 11 Claude skills that check a business before you spend money launching it:
+
+- a board of directors that scores and votes on the idea, using frameworks from Hormozi, Thiel and Jobs
+- a competitor scout
+- a consumer panel of 100 AI buyer agents built from your target customer
+- a pricing strategist and an offer builder
+- a CFO for unit economics and break-even
+- a marketing director with a 30-day launch plan
+- brand, operations and launch leads
+- a business planner that compiles everything into a plan with a verdict: Profitable, Not yet or Incomplete
+
+Run them in order (board → competitors → consumer → pricing → offer → cfo → marketing → brand → ops → launch → plan); each saves its work in a `founder/` folder for the next one. Install with `/plugin marketplace add Jakeschincariol/founder-skill` and then `/plugin install founder-skill@founder-skill` in Claude Code, or copy `skills/founder-*` into `~/.claude/skills/`. It needs Python 3.8+, with nothing to pip install.
+
+---
+
 # The Founder skill
 
 Eleven Claude skills that test a business before you launch it. Free, MIT, no
